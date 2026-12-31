@@ -1,0 +1,40 @@
+
+.flight-container {
+  width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  text-align: center;
+  background-color: #f0f8ff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-family: Arial, sans-serif;
+}
+
+.flight-container h1 {
+  color: #123c69;
+  font-size: 26px;
+}
+
+.flight-container p {
+  color: #444;
+}
+
+.flight-container button {
+  background-color: #123c69;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.flight-container button:hover {
+  background-color: #205b91;
+}
+
+#bookingDetails {
+  margin-top: 25px;
+  color: #123c69;
+  text-align: left;
+}
